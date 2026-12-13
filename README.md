@@ -5,7 +5,7 @@
 * CV / LinkedIn
 * GitHub
 * Portfolio
-* 30–50 applications/week
+* 5–10 applications/week, starting in Month 1
 * Interviews
 * Test assignments
 
@@ -112,12 +112,13 @@
 
 ## 12. Portfolio
 
-* Pisarick Guessr
-* AutoPartsCatalog
-* WeatherApp
-* BlueFin
-* README / Screenshots
-* Tests / CI
+1. **Crypto Wallet — diploma project.** Flutter, Riverpod, web3dart and FastAPI. Show local transaction signing, transaction history, and how the Python API fetches and caches crypto prices and transaction history.
+2. **Character Guessing Game.** Flutter, Firebase and Provider. Show sign-in, friend invitations and real-time game sessions.
+3. **BlueFin — Personal Finance Tracker.** Flutter and Clean Architecture. Show expense tracking and local data storage.
+
+**Additional projects** — AutoPartsCatalog and WeatherApp.
+
+**For each featured project** — add a README, screenshots or a short demo, and setup instructions. Document how to run existing tests and add CI where it helps.
 
 ## 13. Backend
 
@@ -145,7 +146,7 @@
 
 ### Month 1
 
-Dart → Flutter → Git → CV → GitHub → Applications
+Dart → Flutter → Git → CV → GitHub → Publish the diploma project README → Start sending 5–10 applications/week
 
 ### Month 2
 
@@ -153,7 +154,7 @@ BLoC → Architecture → REST → Firebase → Testing
 
 ### Month 3
 
-Interviews → Test assignments → Portfolio → Applications
+Interviews → Test assignments → Polish the three featured projects → Continue applications
 
 ### Month 4
 
